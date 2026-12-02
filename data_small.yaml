@@ -1,0 +1,12 @@
+
+path: ../PRJ_698_DATA/rdd_small
+
+train: train/images
+val: val/images
+
+names:
+  0: longitudinal crack
+  1: transverse crack
+  2: alligator crack
+  3: other corruption
+  4: Pothole

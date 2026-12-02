@@ -1,0 +1,35 @@
+
+# Python environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets and generated data
+data/
+*.csv
+
+# Model weights and serialized models
+*.pt
+*.pth
+*.pkl
+*.joblib
+
+# Training runs and generated outputs
+runs/
+results/
+outputs/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
